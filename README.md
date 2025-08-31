@@ -2,7 +2,7 @@
 
 📅 A month-view task planner built with React 18 and TypeScript.  
 It allows you to view tasks in a monthly calendar format with navigation for previous/next months and highlights the current day.  
-(No external calendar libraries like FullCalendar are used — the calendar is implemented from scratch.)
+(No external calendar libraries like FullCalendar are used — the calendar is implemented from scratch. )
 
 ---
 
